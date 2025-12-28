@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Digital Detox</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>📉 Digital Detox Dashboard</h1>
+
+<div class="card">
+  <p>Today's Screen Time: <span id="today">5</span> hrs</p>
+  <p>Daily Target: <span id="target">3</span> hrs</p>
+</div>
+
+<div class="actions">
+  <button onclick="addUsage()">+30 mins Usage</button>
+  <button onclick="focusSession()">🎯 Focus Session (30 mins)</button>
+</div>
+
+<h3>Status</h3>
+<p id="status">Start reducing your screen time</p>
+
+<h3>Progress</h3>
+<ul id="progressLog"></ul>
+
+<script src="app.js"></script>
+</body>
+</html>

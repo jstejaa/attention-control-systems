@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Attention Wallet</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>🧒 Attention Wallet</h1>
+
+<div class="wallet">
+  <p>Tokens Earned Today: <span id="earned">50</span></p>
+  <p>Tokens Remaining: <span id="balance">50</span></p>
+</div>
+
+<h3>Use Apps (1 minute)</h3>
+
+<button onclick="useApp('youtube')">YouTube (5 tokens)</button>
+<button onclick="useApp('instagram')">Instagram (4 tokens)</button>
+<button onclick="useApp('games')">Games (3 tokens)</button>
+<button onclick="useApp('learning')">Learning (1 token)</button>
+
+<h3>Dashboard</h3>
+<h3>⚠ Attention Alert</h3>
+<p id="stealer">No usage yet</p>
+<ul id="log"></ul>
+
+<script src="app.js"></script>
+</body>
+</html>

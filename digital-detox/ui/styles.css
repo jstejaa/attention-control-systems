@@ -1,0 +1,28 @@
+body {
+  font-family: Arial;
+  background: #fff7ed;
+  text-align: center;
+}
+
+.card {
+  background: white;
+  width: 320px;
+  margin: 20px auto;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.actions button {
+  margin: 8px;
+  padding: 10px 15px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+#progressLog {
+  width: 320px;
+  margin: auto;
+  text-align: left;
+}

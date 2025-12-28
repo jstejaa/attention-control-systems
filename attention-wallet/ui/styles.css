@@ -1,0 +1,32 @@
+body {
+  font-family: Arial;
+  background: #eef2ff;
+  text-align: center;
+}
+
+.wallet {
+  background: white;
+  width: 320px;
+  margin: 20px auto;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+button {
+  margin: 6px;
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+#log {
+  width: 300px;
+  margin: auto;
+  text-align: left;
+}
